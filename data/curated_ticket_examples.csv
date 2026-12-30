@@ -1,0 +1,26 @@
+Ticket Description,Ticket Type
+My invoice shows a charge that I do not recognize.,Billing inquiry
+I was charged twice for the same order.,Billing inquiry
+Can you explain the extra fee on my monthly bill?,Billing inquiry
+"My payment was deducted, but the invoice still says unpaid.",Billing inquiry
+Please send me a copy of my latest invoice.,Billing inquiry
+I want to cancel my subscription before the next renewal.,Cancellation request
+Please cancel my order before it ships.,Cancellation request
+I no longer need this service and want to terminate it.,Cancellation request
+How can I stop my membership from renewing?,Cancellation request
+Please confirm that my cancellation request has been received.,Cancellation request
+Does this camera support recording in 4K?,Product inquiry
+Is this headset compatible with an Android phone?,Product inquiry
+What is the battery capacity of this device?,Product inquiry
+Which model would you recommend for home use?,Product inquiry
+Can you explain the main features of this product?,Product inquiry
+I received a damaged item and would like my money back.,Refund request
+Please refund the amount I paid for this order.,Refund request
+The product did not meet the description. Can I get a refund?,Refund request
+I returned my purchase but have not received my refund.,Refund request
+I would like to request a refund for my recent purchase.,Refund request
+My laptop crashes whenever I open the application.,Technical issue
+The device will not connect to my home Wi-Fi.,Technical issue
+The application displays an error when I try to log in.,Technical issue
+My phone is not charging even with the original cable.,Technical issue
+The software freezes every time I save a file.,Technical issue

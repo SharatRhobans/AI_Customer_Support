@@ -9,10 +9,9 @@ __pycache__/
 # Jupyter temporary files
 .ipynb_checkpoints/
 
-# Unnecessary project files
+# Backup files
+App_backup.py
 app_backup.py
-notebooks/
 
-# Original and curated training datasets
+# Original dataset (keep excluded)
 data/customer_support_tickets.csv
-data/curated_ticket_examples*.csv
