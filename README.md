@@ -166,6 +166,12 @@ B.E. Electronics and Communication Engineering | 2026
 
 Proof of Concept (POC) – Developed as a practical implementation of Machine Learning and NLP techniques for automating customer support ticket classification and resolution recommendations.
 
+## 🌐 Live Demo
+
+Try the application here:
+
+[AI Customer Support – Live Application](https://aicustomersupport-cyhs7lz45tntmltuknwo22.streamlit.app/)
+
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and its implementation.
